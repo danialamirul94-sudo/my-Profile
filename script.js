@@ -69,3 +69,7 @@ resetBtn.addEventListener("click", function () {
     messageBox.className = "";
 
 });
+
+    messageBox.className = "";
+
+});
